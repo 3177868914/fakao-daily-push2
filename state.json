@@ -1,4 +1,17 @@
 {
-  "pushed_ids": {},
-  "last_push_date": "2026-12-29"
+  "pushed_ids": {
+    "7580500949135287351": {
+      "teacher": "孟献贵",
+      "subject": "民法",
+      "mode": "answer",
+      "pushed_at": "2026-12-30T03:46:42.345071+08:00"
+    },
+    "3084012000042092721": {
+      "teacher": "孟献贵",
+      "subject": "民法",
+      "mode": "answer",
+      "pushed_at": "2026-12-30T03:46:43.930867+08:00"
+    }
+  },
+  "last_push_date": "2026-12-30"
 }
